@@ -29,18 +29,6 @@ data/
 *.parquet
 *.zip
 
-# ==============================
-# Machine Learning models
-# ==============================
-# Ignore generated model files
-*.pkl
-*.pickle
-*.joblib
-*.h5
-*.keras
-*.pt
-*.pth
-
 # Keep the models folder in Git
 !models/.gitkeep
 
