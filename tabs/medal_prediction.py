@@ -39,7 +39,7 @@ def build_medal_prediction_tab():
             {"Model":name,"CV Average Precision":spec["cv_ap"],"Test Average Precision":spec["test_ap"],
              "Test ROC-AUC":spec["roc_auc"],"Test F1":spec["f1"],"Test Accuracy":spec["accuracy"]}
             for name,spec in MODEL_SPECS.items()])
-        gr.Markdown("### Held-out test metrics (reported by Sanaa)")
+        gr.Markdown("### Held-out test metrics")
         gr.Dataframe(value=comparison,interactive=False)
         with gr.Accordion("Prediction explanation and limitations",open=True):
             gr.Markdown("Global feature importance describes the fitted model, not the individual athlete. Importance methods differ between models. Sensitivity displays hypothetical one-variable changes only; it is not a causal explanation.")
@@ -58,7 +58,7 @@ def build_medal_prediction_tab():
                 outcome=predict(name,g,c,a,d,e)
                 prediction_id,status=monitor.record_prediction(outcome,a,e,len(d))
                 label="Medallist (positive class)" if outcome["class"] else "Non-medallist (negative class)"
-                text=(f"### Model decision: **{label}**\n"
+                text=(f"# Model decision: **{label}**\n"
                       f"Raw score: **{outcome['score']:.2%}** · "
                       f"Threshold: **{outcome['threshold']:.8f}**\n\n"
                       f"Model version: `{outcome['version']}`. "
