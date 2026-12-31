@@ -1,0 +1,7 @@
+# Analytics dependencies only; merge the ML dependencies when integrating Sanaa's models.
+pandas==2.3.3
+numpy==2.6.0
+plotly==7.3.0
+gradio==6.34.0
+pycountry==26.2.16
+country_converter==1.4
