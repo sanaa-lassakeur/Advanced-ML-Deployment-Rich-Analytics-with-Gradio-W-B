@@ -33,6 +33,12 @@ def build_app(data=None, results=None):
 
 
 if __name__ == "__main__":
-    # On Gradio 6, theme is provided to launch; light mode can be selected
-    # from settings or the URL query ?__theme=light.
-    build_app().launch(theme=gr.themes.Soft(), share=False, show_error=True)
+    import os
+
+    build_app().launch(
+        theme=gr.themes.Soft(),
+        server_name="0.0.0.0",
+        server_port=int(os.environ.get("PORT", 7860)),
+        share=False,
+        show_error=False
+    )
