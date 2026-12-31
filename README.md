@@ -81,8 +81,6 @@ XGBoost offers advantages in computational efficiency and pipeline size.
 
 Based on these experimental results, **Random Forest is the best-performing model**, while XGBoost remains a lighter and faster alternative.
 
-## 📈 Experiment Tracking and Model Monitoring – Weights & Biases (W&B)
-
 ## 📊 Machine Learning Experiment Tracking – Weights & Biases
 
 We used **Weights & Biases (W&B)** to track and organize our Machine Learning experiments. It helped us monitor evaluation metrics, compare Random Forest and XGBoost models, and organize experimental results.
