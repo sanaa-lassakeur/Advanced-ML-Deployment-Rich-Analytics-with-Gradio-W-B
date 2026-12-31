@@ -200,11 +200,6 @@ The comparison between Random Forest and XGBoost highlights the importance of ev
 
 ---
 
-## 🔗 Repository
-
-**GitHub:**  
-https://github.com/sanaa-lassakeur/Advanced-ML-Deployment-Rich-Analytics-with-Gradio-W-B
-
 ---
 
 <p align="center">
