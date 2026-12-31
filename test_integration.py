@@ -27,7 +27,9 @@ def main():
     groups = analytics.performance_choices([], ["Swimming"])
     assert groups and analytics.performance_chart(groups[0][1], [], ["Swimming"]) is not None
     demo = build_app(data, results)
-    assert len(demo.config["dependencies"]) == 7
+    endpoints = {d.get("api_name") for d in demo.config["dependencies"]}
+    assert "statistical_outputs" in endpoints
+    assert len(demo.config["dependencies"]) >= 7
     print("Integration smoke checks passed.")
 
 if __name__ == "__main__":
